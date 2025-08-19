@@ -6,32 +6,32 @@ BizGrow is built with a modern, scalable React architecture that emphasizes comp
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                     Application Layer                  │
+│                     Application Layer                   │
 ├─────────────────────────────────────────────────────────┤
-│  App.jsx (Main Application)                            │
-│  ├── Router (React Router)                             │
-│  ├── Global State (Context Providers)                  │
-│  └── Error Boundaries                                  │
+│  App.jsx (Main Application)                             │
+│  ├── Router (React Router)                              │
+│  ├── Global State (Context Providers)                   │
+│  └── Error Boundaries                                   │
 ├─────────────────────────────────────────────────────────┤
-│                      Page Layer                        │
+│                      Page Layer                         │
 ├─────────────────────────────────────────────────────────┤
-│  Dashboard.jsx, Analytics.jsx, Settings.jsx            │
+│  Dashboard.jsx, Analytics.jsx, Settings.jsx             │
 ├─────────────────────────────────────────────────────────┤
-│                    Component Layer                     │
+│                    Component Layer                      │
 ├─────────────────────────────────────────────────────────┤
 │  │ Feature Components │  │  UI Components  │            │
 │  ├─ DataManager       │  ├─ Button         │            │
 │  ├─ Analytics Suite   │  ├─ Modal          │            │
-│  ├─ Charts           │  ├─ Input          │            │
-│  └─ Customer CRM     │  └─ Loading        │            │
+│  ├─ Charts            │  ├─ Input          │            │
+│  └─ Customer CRM      │  └─ Loading        │            │
 ├─────────────────────────────────────────────────────────┤
-│                     Service Layer                      │
+│                     Service Layer                       │
 ├─────────────────────────────────────────────────────────┤
-│  Store (dataStore.js), Utils, API Layer                │
+│  Store (dataStore.js), Utils, API Layer                 │
 ├─────────────────────────────────────────────────────────┤
-│                      Data Layer                        │
+│                      Data Layer                         │
 └─────────────────────────────────────────────────────────┘
-│  LocalStorage, Import/Export, Validation               │
+│  LocalStorage, Import/Export, Validation                │
 └─────────────────────────────────────────────────────────┘
 ```
 
