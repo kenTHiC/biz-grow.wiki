@@ -263,7 +263,3 @@ BizGrow is built on modern web technologies:
 ## 📝 License
 
 BizGrow is open-source software licensed under the [[MIT License](https://github.com/kenTHiC/biz-grow/blob/main/LICENSE)](https://github.com/kenTHiC/biz-grow/blob/main/LICENSE).
-
----
-
-*Built with ❤️ for modern businesses*
